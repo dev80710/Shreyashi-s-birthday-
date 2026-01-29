@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Shreyashi 💖</title>
+
+<style>
+body {
+    margin: 0;
+    overflow: hidden;
+    text-align: center;
+    background: linear-gradient(to bottom, #ffe6f0, #fff);
+    font-family: 'Comic Sans MS', cursive;
+}
+
+/* Heading */
+h1 {
+    margin-top: 30px;
+    font-size: clamp(26px, 6vw, 42px);
+    color: #ff1493;
+}
+
+/* Image */
+img {
+    width: 65%;
+    max-width: 240px;
+    border-radius: 25px;
+    margin-top: 15px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+/* Message card */
+.message {
+    margin: 20px auto;
+    width: 85%;
+    max-width: 320px;
+    background: white;
+    padding: 18px;
+    border-radius: 20px;
+    color: #444;
+    font-size: clamp(14px, 4vw, 16px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Falling flowers */
+.flower {
+    position: absolute;
+    top: -40px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+/* Sparkles */
+.sparkle {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: gold;
+    border-radius: 50%;
+    box-shadow: 0 0 10px gold;
+    animation: sparkle 2s infinite ease-in-out;
+}
+
+@keyframes sparkle {
+    0%,100% { opacity: 0; transform: scale(0.5); }
+    50% { opacity: 1; transform: scale(1.2); }
+}
+</style>
+</head>
+
+<body>
+
+<h1>💖 VERY VERY HAPPY BIRTHDAY 💖<br>Shreyashi 🎂</h1>
+
+<!-- Replace image.jpg with her photo -->
+<img src="shreyoshi.jpg" alt="Shreyashi">
+
+<div class="message">
+    🌸 Dear Shreyashi 🌸<br><br>
+    On this special day, I hope your heart is filled with smiles,
+    your day is wrapped in happiness, and your year shines brighter
+    than ever. You deserve all the love, laughter, and magic today
+    and always 💕✨<br><br>
+    Stay cute, stay amazing 💖
+</div>
+
+<script>
+/* Flowers */
+const flowers = ["🌸","🌷","🌼","💐","🌺"];
+for (let i = 0; i < 25; i++) {
+    let f = document.createElement("div");
+    f.className = "flower";
+    f.innerHTML = flowers[Math.floor(Math.random() * flowers.length)];
+    f.style.left = Math.random() * 100 + "vw";
+    f.style.fontSize = (18 + Math.random() * 18) + "px";
+    f.style.animationDuration = (4 + Math.random() * 5) + "s";
+    document.body.appendChild(f);
+}
+
+/* Sparkles */
+for (let i = 0; i < 40; i++) {
+    let s = document.createElement("div");
+    s.className = "sparkle";
+    s.style.left = Math.random() * 100 + "vw";
+    s.style.top = Math.random() * 100 + "vh";
+    s.style.animationDelay = Math.random() * 2 + "s";
+    document.body.appendChild(s);
+}
+</script>
+
+</body>
+</html>
